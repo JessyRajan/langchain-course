@@ -20,7 +20,7 @@ def search(query: str) -> str:
     return "This is a test response"
 
 #create the agent
-#llm = ChatOpenAI()
+#llm = ChatOpenAI("gpt-5")
 llm = ChatGoogleGenerativeAI(
     model="gemini-2.5-flash",
     temperature=0
